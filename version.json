@@ -1,0 +1,1 @@
+{"updated":"2026-12-14T18:14:12.191134+00:00","episodes":10123260,"shards":97570,"castLimit":5,"directorLimit":1,"writerLimit":2,"formatVersion":1,"shardStrategy":"tconst[2:7]","pathPattern":"episodes/{prefix}/{shard}.json"}
